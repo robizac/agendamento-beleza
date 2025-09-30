@@ -1,0 +1,54 @@
+-------------------------------------------------------------------------------
+Test set: br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 1, Errors: 3, Skipped: 0, Time elapsed: 0.024 s <<< FAILURE! -- in br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest
+br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveBuscarProfissionalPorIdComSucesso -- Time elapsed: 0.019 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "br.com.postech.agendamentobeleza.domain.vo.HorarioFuncionamento.horario()" because the return value of "br.com.postech.agendamentobeleza.domain.vo.Estabelecimento.getHorarioAbertura()" is null
+	at br.com.postech.agendamentobeleza.adapter.mapper.EstabelecimentoMapper.toDTO(EstabelecimentoMapper.java:53)
+	at br.com.postech.agendamentobeleza.adapter.mapper.ProfissionalMapper.toDTO(ProfissionalMapper.java:44)
+	at br.com.postech.agendamentobeleza.domain.usecase.ProfissionalService.buscarPorId(ProfissionalService.java:34)
+	at br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveBuscarProfissionalPorIdComSucesso(ProfissionalServiceTest.java:74)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveCadastrarProfissionalComSucesso -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "br.com.postech.agendamentobeleza.domain.vo.HorarioFuncionamento.horario()" because the return value of "br.com.postech.agendamentobeleza.domain.vo.Estabelecimento.getHorarioAbertura()" is null
+	at br.com.postech.agendamentobeleza.adapter.mapper.EstabelecimentoMapper.toDTO(EstabelecimentoMapper.java:53)
+	at br.com.postech.agendamentobeleza.adapter.mapper.ProfissionalMapper.toDTO(ProfissionalMapper.java:44)
+	at br.com.postech.agendamentobeleza.domain.usecase.ProfissionalService.cadastrar(ProfissionalService.java:22)
+	at br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveCadastrarProfissionalComSucesso(ProfissionalServiceTest.java:54)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveAtualizarProfissionalComSucesso -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:49)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:35)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:30)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:304)
+	at br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveAtualizarProfissionalComSucesso(ProfissionalServiceTest.java:95)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveListarTodosProfissionaisComSucesso -- Time elapsed: 0 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "br.com.postech.agendamentobeleza.domain.vo.HorarioFuncionamento.horario()" because the return value of "br.com.postech.agendamentobeleza.domain.vo.Estabelecimento.getHorarioAbertura()" is null
+	at br.com.postech.agendamentobeleza.adapter.mapper.EstabelecimentoMapper.toDTO(EstabelecimentoMapper.java:53)
+	at br.com.postech.agendamentobeleza.adapter.mapper.ProfissionalMapper.toDTO(ProfissionalMapper.java:44)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at br.com.postech.agendamentobeleza.domain.usecase.ProfissionalService.listarTodos(ProfissionalService.java:28)
+	at br.com.postech.agendamentobeleza.domain.usecase.ProfissionalServiceTest.deveListarTodosProfissionaisComSucesso(ProfissionalServiceTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

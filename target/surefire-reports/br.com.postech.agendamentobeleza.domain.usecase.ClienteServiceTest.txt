@@ -1,0 +1,76 @@
+-------------------------------------------------------------------------------
+Test set: br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 9, Skipped: 0, Time elapsed: 0.022 s <<< FAILURE! -- in br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveLancarExcecaoQuandoClienteNaoEncontrado -- Time elapsed: 0.018 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveRetornarListaVaziaSeNaoHouverClientes -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveCriarClienteComSucesso -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveAtualizarClienteComSucesso -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveListarTodosClientesComSucesso -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveDeletarClienteComSucesso -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveLancarExcecaoAoTentarDeletarClienteInexistente -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveLancarExcecaoAoAtualizarClienteInexistente -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.deveBuscarClientePorIdComSucesso -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: Telefone inválido
+	at br.com.postech.agendamentobeleza.domain.vo.Telefone.<init>(Telefone.java:15)
+	at br.com.postech.agendamentobeleza.domain.usecase.ClienteServiceTest.setUp(ClienteServiceTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

@@ -1,0 +1,47 @@
+version: '3.8'
+services:
+ # 1. Serviço de Aplicação (Exemplo)
+ app:
+  image: node:20
+  container_name: agendamento-app
+  # Seu código de aplicação se conectaria aqui
+  depends_on:
+   - db
+  # Exemplo de comando que não faz nada, apenas para manter o container rodando
+  command: tail -f /dev/null
+  networks:
+   - agendamento-net
+
+ # 2. Serviço do Banco de Dados PostgreSQL
+ db:
+  image: postgres:16-alpine
+  container_name: agendamento-db
+  restart: always
+  environment:
+   POSTGRES_USER: user
+   POSTGRES_PASSWORD: password
+   POSTGRES_DB: agendamentos_db
+  ports:
+   - "5432:5432"
+  networks:
+   - agendamento-net
+
+  # PARTE ESSENCIAL 1: Mapeamento no Container
+  # Esta linha diz: "A pasta interna de dados do Postgres (destino)
+  # deve usar o volume nomeado 'postgres_data' (origem)."
+  volumes:
+   - postgres_data:/var/lib/postgresql/data
+
+# 3. Definição de Redes
+networks:
+ agendamento-net:
+  driver: bridge
+
+# 4. Definição de Volumes
+# PARTE ESSENCIAL 2: Criação do Volume Nomeado
+# Este bloco informa ao Docker para criar e gerenciar um volume chamado 'postgres_data'.
+# É aqui que os dados serão fisicamente armazenados no seu computador hospedeiro.
+volumes:
+ postgres_data:
+  # A linha abaixo é opcional, mas garante que o Docker gerencie o volume.
+  driver: local

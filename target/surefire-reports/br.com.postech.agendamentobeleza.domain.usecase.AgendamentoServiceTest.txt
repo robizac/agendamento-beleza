@@ -1,0 +1,13 @@
+-------------------------------------------------------------------------------
+Test set: br.com.postech.agendamentobeleza.domain.usecase.AgendamentoServiceTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.038 s <<< FAILURE! -- in br.com.postech.agendamentobeleza.domain.usecase.AgendamentoServiceTest
+br.com.postech.agendamentobeleza.domain.usecase.AgendamentoServiceTest.deveReagendarComSucesso -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalStateException: Só é possível reagendar agendamentos confirmados.
+	at br.com.postech.agendamentobeleza.domain.vo.Agendamento.reagendar(Agendamento.java:27)
+	at br.com.postech.agendamentobeleza.domain.usecase.AgendamentoService.reagendar(AgendamentoService.java:42)
+	at br.com.postech.agendamentobeleza.domain.usecase.AgendamentoServiceTest.deveReagendarComSucesso(AgendamentoServiceTest.java:145)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
