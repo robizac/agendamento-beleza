@@ -1,0 +1,77 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Environment-dependent path to Maven home directory
+/mavenHomeManager.xml
+
+
+Exclusões Gerais (Sistema Operacional)
+######################################
+.DS_Store
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+Exclusões Específicas do IDE (IntelliJ IDEA)
+######################################
+
+Configurações do projeto local (Essenciais para ignorar)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/libraries/
+.idea/shelf/
+.idea/httpRequests/
+
+Pasta de saída de compilação
+out/
+
+Arquivos de histórico local
+.history/
+
+Arquivos de cache e logs
+*.iws
+*.iml
+*.ipr
+*.log
+
+Exclusões de Build Tools (Maven e Gradle)
+######################################
+
+Maven
+target/
+pom.xml.tag
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/wrapper/maven-wrapper.jar
+
+Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+Arquivos gerados por testes ou logs
+######################################
+*.class
+*.jar
+*.war
+*.zip
+*.tar
+.tar.gz
+hs_err_pid
+/bin/
+/logs/
+/temp/
+
+Variáveis de ambiente e segredos
+######################################
+
+Sempre ignore arquivos com informações sensíveis, como
+chaves de API, senhas ou configurações de banco de dados locais.
+*.env
+.env
+.local-config
+
